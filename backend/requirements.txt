@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+rembg
+pillow
+python-multipart
+python-dotenv
+motor
+pydantic[email]
+PyJWT
+passlib[bcrypt]
+python-jose[cryptography]
+google-auth
+requests
